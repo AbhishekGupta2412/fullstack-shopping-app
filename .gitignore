@@ -1,0 +1,9 @@
+# Go backend
+*.db
+*.exe
+
+# Node frontend
+/shopping-cart-ui/node_modules
+/shopping-cart-ui/build
+.DS_Store
+npm-debug.log*
